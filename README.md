@@ -18,8 +18,8 @@ const name = 'foo bar'
 await $`mkdir /tmp/${name}`
 ```
 
-Bash is great, but when it comes to writing more complex scripts,
-many people prefer a more convenient programming language.
+Bash is great for simple scripting, but due to its limited control structures, escaping issues, and tricky syntax,
+many developers prefer a more convenient programming language for writing complex scripts.
 JavaScript is a perfect choice, but the Node.js standard library
 requires additional hassle before using. No compromise, take the best of both. The `zx` package provides
 useful cross-platform wrappers around `child_process`, escapes arguments and
